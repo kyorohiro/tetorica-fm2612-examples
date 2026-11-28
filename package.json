@@ -34,10 +34,12 @@
     "check:wonderswan-timed": "node examples/wonderswan/registers/01-timed-operations/node/main.mjs && node scripts/check-timed-browser.mjs --case=wonderswanTimed",
     "check:dmg-sid:node": "node examples/gameboy/registers/01-timed-operations/node/main.mjs && node examples/c64/sid/04-timed-motion/node/main.mjs",
     "check:dmg-sid:browser": "node scripts/check-dmg-sid-timed-browser.mjs",
-    "check:dmg-sid-timed": "npm run check:dmg-sid:node && npm run check:dmg-sid:browser"
+    "check:dmg-sid-timed": "npm run check:dmg-sid:node && npm run check:dmg-sid:browser",
+    "build:coin": "node scripts/build-ym2612-coin.mjs",
+    "check:coin": "npm run build:coin && node scripts/check-ym2612-coin.mjs"
   },
   "dependencies": {
-    "tetorica-fm2612": "0.2.48"
+    "tetorica-fm2612": "0.2.49"
   },
   "devDependencies": {
     "playwright": "1.63.0"

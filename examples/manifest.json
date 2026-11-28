@@ -1,5 +1,11 @@
 [
   {
+    "id": "embedding/13-ym2612-coin",
+    "title": "YM2612 のコイン音",
+    "description": "ymfm だけを同梱して、ゲームの効果音を鳴らす。",
+    "environments": ["web"]
+  },
+  {
     "id": "genesis/fm/01-single-note",
     "title": "最初の FM 発音",
     "description": "sine プリセット、noteOn / noteOff を Transport 経由でリアルタイム再生する最小例。",

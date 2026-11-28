@@ -1,7 +1,7 @@
 # tetorica-fm2612 examples
 
 `tetorica-fm2612` を import して使う、機能別の小さなサンプル集。
-公開済み npm `tetorica-fm2612@0.2.48` を使用します。チップ別の基本例は WorkletTransport / AudifyTransport、DX7・SNES・PC Engine・MSX 合奏の Web 演奏は Playground Runtime を使います。導入手順は末尾の「Transport の例」を参照してください。
+公開済み npm `tetorica-fm2612@0.2.49` を使用します。チップ別の基本例は WorkletTransport / AudifyTransport、DX7・SNES・PC Engine・MSX 合奏の Web 演奏は Playground Runtime を使います。導入手順は末尾の「Transport の例」を参照してください。
 SIDは専用APIのAudioWorklet接続と、共通factory／専用coreから直接PCMを生成するNode例を用意しています。
 PCM 生成・WAV 保存は専用例に置き、Web Audio を使う埋め込み例と、Node の nativeFX / 音声デバイス出力の例も掲載しています。本体リポジトリには依存しません。
 
@@ -12,10 +12,12 @@ PCM 生成・WAV 保存は専用例に置き、Web Audio を使う埋め込み�
 [hello_ymfm_wasm/packages/fm2612](https://github.com/kyorohiro/hello_ymfm_wasm/tree/main/packages/fm2612)
 を参照してください。
 
+ゲームで効果音を鳴らす最小構成は [YM2612 のコイン音](examples/embedding/13-ym2612-coin/README.md) を参照してください。専用ビルドで配布用の7ファイルを取り出せます。
+
 ## API を探す
 
 機能から import 先を探すには、パッケージ README の
-[API entry points](https://github.com/kyorohiro/hello_ymfm_wasm/tree/main/packages/fm2612#api-entry-points)
+[API entry points](https://github.com/kyorohiro/hello_ymfm_wasm/blob/be2cebbedb52327e8ee2f8e629145c730ebbb318/packages/fm2612/README.md#api-entry-points)
 を参照してください。チップ生成・Synth・Transport・音程変換・WAV・音色ファイルなどの入口を一覧にしています。
 
 例えば Hz を YM2612 の BLOCK/FNUM に変換する helper は、ルートではなく `pitch.js` から import します。

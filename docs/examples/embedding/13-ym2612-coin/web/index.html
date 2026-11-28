@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YM2612 コイン音</title>
+<style>
+  :root { color-scheme: dark; font: 1rem system-ui, sans-serif; background: #19252c; color: #fff8ea }
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center }
+  main { text-align: center; padding: 1.5rem }
+  button { background: #ffda77; color: #242324; border: 0; border-radius: .5rem; padding: .8rem 1.6rem; font: inherit; font-weight: bold; cursor: pointer }
+  button:focus-visible { outline: 3px solid white; outline-offset: 4px }
+</style>
+<script type="importmap">{"imports":{"tetorica-fm2612/":"../../../../vendor/tetorica-fm2612/"}}</script>
+<main>
+  <h1>YM2612 コイン音</h1>
+  <button type="button">コインを鳴らす</button>
+  <p role="alert" hidden></p>
+</main>
+<script type="module" src="./main.js"></script>
+</html>
